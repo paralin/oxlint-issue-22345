@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "lib": ["ESNext", "DOM"],
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "paths": {
+      "@example/sdk": ["./packages/sdk/plugin.ts"],
+      "@example/sdk/*": ["./packages/sdk/*"]
+    }
+  },
+  "include": ["src/**/*", "packages/**/*"]
+}

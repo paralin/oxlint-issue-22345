@@ -1,0 +1,20 @@
+{
+  "name": "oxc-type-aware-issue",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "bun run typecheck:extended",
+    "typecheck:base": "tsgo --noEmit -p tsconfig.json",
+    "typecheck:extended": "tsgo --noEmit -p tsconfig.extended.json",
+    "lint:alias:base-owned": "oxlint --type-aware --tsconfig tsconfig.json src/alias.ts",
+    "lint:relative": "oxlint --type-aware --tsconfig tsconfig.extended.json plugin/relative.ts",
+    "lint:alias": "oxlint --type-aware --tsconfig tsconfig.extended.json plugin/alias.ts",
+    "lint:all": "oxlint --type-aware --tsconfig tsconfig.extended.json plugin"
+  },
+  "devDependencies": {
+    "@typescript/native-preview": "^7.0.0-dev.20260505.1",
+    "oxlint": "^1.64.0",
+    "oxlint-tsgolint": "^0.22.1",
+    "typescript": "^6.0.3"
+  }
+}
